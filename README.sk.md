@@ -82,6 +82,12 @@ Texty sú v `languages\<kód>.json` vedľa `ShotLite.exe`, kód je ISO názov ja
 
 Nový jazyk: skopíruj `en-US.json` napr. ako `ro-RO.json`, prelož hodnoty a uprav `_language` (názov v zozname). Kľúče nemeň.
 
+## Podpora
+
+ShotLite je zadarmo. Ak ti pomáha, môžeš mi kúpiť kávu ☕
+
+[![Kúp mi kávu cez PayPal](https://img.shields.io/badge/K%C3%BAp%20mi%20k%C3%A1vu-PayPal-0070BA?logo=paypal&logoColor=white)](https://paypal.me/otaznik)
+
 ## Licencia
 
 ShotLite je open source pod licenciou [MIT](LICENSE).

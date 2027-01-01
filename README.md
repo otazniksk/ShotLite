@@ -84,6 +84,12 @@ The settings offer every file found in the folder. On first start the language f
 
 To add a language: copy `en-US.json`, e.g. as `ro-RO.json`, translate the values and set `_language` (the name shown in the list). Do not change the keys. Translations other than English and Slovak were machine-assisted; corrections from native speakers are welcome.
 
+## Support
+
+ShotLite is free. If it helps you, you can buy me a coffee ☕
+
+[![Buy me a coffee via PayPal](https://img.shields.io/badge/Buy%20me%20a%20coffee-PayPal-0070BA?logo=paypal&logoColor=white)](https://paypal.me/otaznik)
+
 ## License
 
 ShotLite is open source under the [MIT License](LICENSE).
